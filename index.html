@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#10203a" />
+    <meta name="description" content="Fire Goat — небольшие браузерные игры. Играйте бесплатно прямо в браузере, на телефоне и на десктопе." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Fire Goat — игры" />
+    <meta property="og:description" content="Небольшие браузерные игры: Снежная Битва и Пончиковая Паника. Играйте прямо в браузере." />
+    <meta property="og:url" content="https://fire-goat.ru/" />
+    <meta property="og:image" content="https://fire-goat.ru/snowball-cover.png" />
+    <link rel="icon" type="image/png" href="./favicon.png" />
+    <title>Fire Goat — игры</title>
+    <style>
+      :root {
+        --bg: #10203a;
+        --bg2: #182c4d;
+        --text: #eef4ff;
+        --muted: #9fb3d1;
+        --accent: #ffb830;
+      }
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        min-height: 100vh;
+        background: linear-gradient(180deg, var(--bg) 0%, var(--bg2) 100%);
+        color: var(--text);
+        font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 48px 20px;
+      }
+      header { text-align: center; margin-bottom: 40px; }
+      header img { width: 72px; height: 72px; }
+      h1 { font-size: 2.2rem; margin-top: 12px; letter-spacing: 0.5px; }
+      .tagline { color: var(--muted); margin-top: 8px; }
+      .games {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 340px));
+        gap: 24px;
+        justify-content: center;
+        width: 100%;
+        max-width: 800px;
+      }
+      .card {
+        background: rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 16px;
+        overflow: hidden;
+        text-decoration: none;
+        color: var(--text);
+        transition: transform 0.15s ease, border-color 0.15s ease;
+        display: flex;
+        flex-direction: column;
+      }
+      .card:hover { transform: translateY(-3px); border-color: var(--accent); }
+      .card img { width: 100%; aspect-ratio: 1200 / 630; object-fit: cover; display: block; }
+      .card .body { padding: 16px 18px 20px; }
+      .card h2 { font-size: 1.3rem; margin-bottom: 6px; }
+      .card p { color: var(--muted); font-size: 0.95rem; line-height: 1.45; }
+      .card .play {
+        margin-top: 14px;
+        display: inline-block;
+        background: var(--accent);
+        color: #10203a;
+        font-weight: 600;
+        padding: 8px 18px;
+        border-radius: 999px;
+        font-size: 0.95rem;
+      }
+      footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; text-align: center; line-height: 1.8; }
+      footer a { color: var(--muted); }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img src="./favicon.png" alt="Fire Goat" />
+      <h1>Fire Goat</h1>
+      <p class="tagline">Небольшие браузерные игры — играй прямо здесь</p>
+    </header>
+
+    <main class="games">
+      <a class="card" href="./snowball_fight/">
+        <img src="./snowball-cover.png" alt="Снежная Битва" />
+        <div class="body">
+          <h2>Снежная Битва — Ледяной Побег</h2>
+          <p>3D-лабиринт со снеговиком и стаей пингвинов. Замораживай снежками, собирай рождественские реликвии и успевай к выходу до метели.</p>
+          <span class="play">Играть</span>
+        </div>
+      </a>
+
+      <a class="card" href="./donut_panic/">
+        <img src="./donut-favicon.png" alt="Пончиковая Паника" style="object-fit: contain; background: #1a2f52; padding: 24px;" />
+        <div class="body">
+          <h2>Пончиковая Паника</h2>
+          <p>Первая игра студии: быстрый аркадный прототип, с которого всё началось. Доступна как есть — часть истории Fire Goat.</p>
+          <span class="play">Играть</span>
+        </div>
+      </a>
+    </main>
+
+    <footer>
+      <p>
+        <a href="https://boosty.to/firegoat" rel="noopener">Boosty</a> ·
+        <a href="https://t.me/firegoat_studio" rel="noopener">Telegram</a> ·
+        <a href="https://vk.com/firegoat_studio" rel="noopener">VK</a> ·
+        <a href="https://www.youtube.com/@FireGoat_Studio" rel="noopener">YouTube</a>
+      </p>
+      <p>© Fire Goat Studio</p>
+    </footer>
+  </body>
+</html>

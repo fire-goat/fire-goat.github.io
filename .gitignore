@@ -1,0 +1,3 @@
+# Ignore OS and editor noise
+.DS_Store
+*.log
