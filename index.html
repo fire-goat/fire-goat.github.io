@@ -7,7 +7,7 @@
     <meta name="description" content="Fire Goat — небольшие браузерные игры. Играйте бесплатно прямо в браузере, на телефоне и на десктопе." />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Fire Goat — игры" />
-    <meta property="og:description" content="Небольшие браузерные игры: Снежная Битва и Пончиковая Паника. Играйте прямо в браузере." />
+    <meta property="og:description" content="Небольшие браузерные игры: Снежная Битва, Снежная Битва 3D и Пончиковая Паника. Играйте прямо в браузере." />
     <meta property="og:url" content="https://fire-goat.ru/" />
     <meta property="og:image" content="https://fire-goat.ru/snowball-cover.png" />
     <link rel="icon" type="image/png" href="./favicon.png" />
@@ -32,7 +32,14 @@
         padding: 48px 20px;
       }
       header { text-align: center; margin-bottom: 40px; }
-      header img { width: 72px; height: 72px; }
+      header img {
+        width: 88px;
+        height: 88px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid rgba(255, 255, 255, 0.18);
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+      }
       h1 { font-size: 2.2rem; margin-top: 12px; letter-spacing: 0.5px; }
       .tagline { color: var(--muted); margin-top: 8px; }
       .games {
@@ -75,7 +82,7 @@
   </head>
   <body>
     <header>
-      <img src="./favicon.png" alt="Fire Goat" />
+      <img src="./avatar.jpg" alt="Fire Goat" />
       <h1>Fire Goat</h1>
       <p class="tagline">Небольшие браузерные игры — играй прямо здесь</p>
     </header>
@@ -86,6 +93,15 @@
         <div class="body">
           <h2>Снежная Битва — Ледяной Побег</h2>
           <p>3D-лабиринт со снеговиком и стаей пингвинов. Замораживай снежками, собирай рождественские реликвии и успевай к выходу до метели.</p>
+          <span class="play">Играть</span>
+        </div>
+      </a>
+
+      <a class="card" href="./snowball_fight_3d/">
+        <img src="./snowball-3d-cover.jpg" alt="Снежная Битва 3D — Ледяной Побег" />
+        <div class="body">
+          <h2>Снежная Битва 3D — Ледяной Побег</h2>
+          <p>Та же «Снежная Битва» с другой точки зрения: теперь это экшен от первого лица (а по клавише V — и от третьего). Тот же снеговик и стая пингвинов в 3D-лабиринте: замораживай снежками, собирай реликвии и успевай к выходу до метели.</p>
           <span class="play">Играть</span>
         </div>
       </a>
